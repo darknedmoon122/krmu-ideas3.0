@@ -10,7 +10,7 @@ export const sites = [
   {
     "id": "eiffel-tower",
     "title": "Eiffel Tower, France",
-    "image": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.aparisguide.com%2Feiffeltower%2F&psig=AOvVaw1Lr0Du50L2MfNA2sI52r-q&ust=1763434503760000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCJDNpt6X-JADFQAAAAAdAAAAABAE",
+    "image": "https://commons.wikimedia.org/wiki/File:Paris_Eiffel_Tower_from_below_2014-10-05_bis.jpgges&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCJDNpt6X-JADFQAAAAAdAAAAABAE",
     "description": "The Eiffel Tower is a wrought-iron lattice tower on the Champ de Mars in Paris, constructed in 1889 for the Exposition Universelle. Designed by engineer Gustave Eiffel, it stands as an international symbol of France and offers panoramic city views from its observation decks.",
     "visit_info": "Best time: Spring or Fall. Book summit tickets online."
   },
